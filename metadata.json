@@ -1,0 +1,8 @@
+{
+  "name": "Angles Creative Studios",
+  "description": "A cutting-edge media house specializing in architectural photography, sharp cinematic narratives, and bold brand perspectives.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
